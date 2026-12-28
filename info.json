@@ -1,17 +1,17 @@
 {
     "currently_under_test": false,
     "days_until_next_test": 2,
-    "end_datetime": "2026-12-27T09:48:29.731210",
-    "end_epoch": 1798364909.73121,
+    "end_datetime": "2026-12-28T12:04:11.156046",
+    "end_epoch": 1798459451.156046,
     "name": "repository-structure",
-    "previous_end_datetime": "2026-12-26T09:23:14.833923",
-    "previous_end_epoch": 1798276994.833923,
-    "previous_start_datetime": "2026-12-26T09:22:18.782642",
-    "previous_start_epoch": 1798276938.782642,
+    "previous_end_datetime": "2026-12-27T09:48:29.731210",
+    "previous_end_epoch": 1798364909.73121,
+    "previous_start_datetime": "2026-12-27T09:47:02.733839",
+    "previous_start_epoch": 1798364822.733839,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "https://raw.githubusercontent.com/funilrys/PyFunceble/dev/examples/lists/simple",
-    "start_datetime": "2026-12-27T09:47:02.733839",
-    "start_epoch": 1798364822.733839
+    "start_datetime": "2026-12-28T12:02:58.117149",
+    "start_epoch": 1798459378.117149
 }
